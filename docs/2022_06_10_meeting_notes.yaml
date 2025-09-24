@@ -1,0 +1,43 @@
+################################################################################
+# Notes meeting Rambøll 2022-06-10 online
+################################################################################
+To mention:
+    - Tier 1 and 2 covers all of DK
+        - Almost fully implemented, missing co_eq for Tier 2
+        - Methan not included because realized can be done for Tier 1/2
+            - After started working on Tier 3
+    - All tier (1/2/3) configurations parameters taken for newest document
+        - There is an Excel and a document, document is ground-truth
+        - Excel not equals document in multiple places!
+            - Takes time to 
+    - Tier 1 and 2 over estimates emissions
+        - Best guess 25-50% for tier 2, 50-100% for tier 1
+        - Think that relative values are still useful
+    - Finest level of information is at segment level
+        - OSM map is used below, can be used without any payments
+        - Requires a guess on AADT, currently using road category for this
+    - Software architecture
+        - Data warehouse to store all values computed at a segment level
+            - Rows for tier 1/2/3 for 
+            - Tier 1 = 500K segments x   16 =   8 million rows (worst case)
+            - Tier 2 = 500K segmetns x  217 = 100 million rows (worst case)
+            - Tier 3 = 500K segmetns x 1228 = 700 million rows (worst case)
+                - On a per months then 12 x 700 million = 6-8 billions rows
+        - All emission numbers made available via RESTful API
+            - Rambøll IT can call this for many requests
+            - Can be made online in 4-5 workdays
+        - Web frontend for demoing the functionality
+            - Currently runs internally
+    
+Perspectives:
+    - Full list of assumptions documented in the Excel files for a profile!
+        - What are the input for the emissions estimates
+    - COPERT Street Level development, no progress for multiple years
+        - Only two points, i.e., no routing or no area
+        - Unclear what the do with speeds
+    - Tier 1 and 2 and Rambøll Commercials
+        - Pay to get the accurate numbers
+    - Say very accurately where you will have the improvements, at a segment level.
+
+Future:
+    - Requirements to map foundation

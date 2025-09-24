@@ -1,0 +1,117 @@
+################################################################################
+# Notes on the web front-end for Copert
+################################################################################
+Purpose:
+    - Shows the content from the Danish road network
+    - Reuse as much as possible from GPS-Dash solution
+    - Based on RESTful endpoints (Kasper is working on these) and not SQL/SP as GPS-Dash
+    - Supports (eventually) tier 1 to 3
+
+General:
+    - Prefix of endpoints set some
+        - end-point host rgbmonster.srv.aau.dk:9220
+        - All info at http://rgbmonster.srv.aau.dk:9220/docs
+        - Part of the environment setup
+        - Must be easy to change to have test and production
+
+CSV Download (in general):
+    - General for all downloads in the solution
+    - Column separator is pipe "|""
+    - Column names first row in download
+    - Downloaded file format  daisy_copert_tier_1_<specific>_<segment_id>_<datetime>.
+    - Check that downloaded files are Excel friendly
+
+TODO (KT):
+    - Add municipalities to be use for the polygon parts
+    - Heatmap for all segments in an area
+        - Must filter related to road category
+    - What about a profile ('default' as default)?
+
+########################################
+# Selections
+########################################
+Landing Page:
+    - Like GPS-Dash, with a background map of Denmark
+        - Reuse Leaflet
+    - Upper-right corner Menu/Reset buttons
+    - Drop down box with profiles (default is default)
+    - Reset button
+        - Removes all needles currently shown on the map
+    - Menu button
+        - Selection Type
+            - Segment user must click in one position/needle
+            - Route user must set two needles
+
+Segment Picked:
+    - When user clicks the segment is high-lighted (GeoJSON returned)
+    - Click linestring -> Segment Pop-up (like GPS-Dash)
+
+Route Picked:
+    - The purpose is to show the fuel-consumption/pollutants for all segments on the route
+    - When user clicked two times on the map a linestring is returned
+
+########################################
+# Segment Pop Up and Segment Open-Graph
+########################################
+Segment Pop Up:
+    - Shows segment metadata (like GPS-dash)
+        - Direction/Length/Speed limit/Category
+        - Total CO2 (always in grams)
+    - Button Open Graph -> big pop-up as in GPSDash (Segment Open-Graph)
+
+Segment Open-Graph:
+    - At the top show the road segment ID and road name (not in GPS-Dash)
+    - There is no tabs "temporal filter/weather filter/settings"
+    - Tab Page: Metadata
+        - Show the same information as on the "Segment Pop Up"
+        - AADT for the segment (new item compared to GPS-Dash)
+        - Total CO2 (new item)
+        - Button Download
+            - file daisy_copert_tier_1_metadata_<segment_id>_<datetime>.csv
+        - Button Close
+            - Closes the Segment Open-Graph and returns to background map
+    - Tab Page: Table
+        - Shows the pollutant data in a tabular format
+        - Button Download
+            - file daisy_copert_tier_1_<segment_id>_<datetime>.csv
+        - Button Close
+            - Closes the Segment Open-Graph and returns to background map
+    - Tab Page: Vehicle Category
+        - Stacked bar chart, one each pollutant (0-100%)
+        - Divided by the vehicle category (order is PC(lowest)|LCV|HDV|L)
+        - Button Download
+            - daisy_copert_tier_1_vehicle_category_<segment_id>_<datetime>.csv
+        - Button Close
+            - Closes the Segment Open-Graph and returns to background map
+        - Question
+            - Can you filter, e.g., remove the L-category and then get stacked bar charts updated?
+    - Tab Page: Fuel Type
+        - Stacked bar chart, one each pollutant (0-100%) (gasoline|diesel|)
+        - Button Download
+            - daisy_copert_tier_1_fuel_type_<segment_id>_<datetime>.csv
+        - Button Close
+            - Closes the Segment Open-Graph and returns to background map
+
+########################################
+# Route Pop Up and Route Open-Graph
+########################################
+Route Pop Up:
+    - Shows route metadata (like GPS-dash)
+        - Length
+        - Total CO2
+    - Button Open Graph -> big pop-up as in GPSDash (Route Open-Graph)
+
+Route Open-Graph:
+    - Tab Page: Table
+        - Shows the pollutant data in a tabular format for all segments
+        - Button Download
+            - file daisy_copert_tier_1_route_<datetime>.csv
+        - Button Close
+            - Closes the Route Open-Graph and returns to background map
+    - Tab Page: Vehicle Category
+        - Stacked bar chart, one each pollutant (0-100%)
+        - Divided by the vehicle category (order is PC(lowest)|LCV|HDV|L)
+        - Button Download
+            - daisy_copert_tier_1_vehicle_category_route_<datetime>.csv
+        - Button Close
+            - Closes the Segment Open-Graph and returns to background map

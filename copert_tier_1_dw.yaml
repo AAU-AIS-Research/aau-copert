@@ -1,0 +1,148 @@
+Purpose:
+    - Use the Copert Tier 1 model for Road Transport to add a fuel
+      estimate and a pollution to each road segment in Denmark.
+    - At a fine-grained of granularity to make it relevant for the public
+
+Source:
+    - "http://efdb.apps.eea.europa.eu/?source=%7B%22query%22%3A%7B%22match_all%22%3A%7B%7D%7D%2C%22display_type%22%3A%22tabular%22%7D"
+    - Liquid density table https://www.engineeringtoolbox.com/liquids-densities-d_743.html
+
+Limitation:
+    - No mopeds/motorcycles in Tier 1
+    - Table 3-13 Tier 1 CO2 emission factors from combustion of lubricant oil
+        - not used in the first iteration
+
+TODO:
+    - Find out what is in Table 3-8 and Table 3-9
+    - Table 3-10 PB should this be included? Ask Rambøll
+    - How to read Table 3-11
+    - How to deal with E5, E10, E85 in Table 3-12
+    - CNG = LNG? Table 3-12
+
+Simplifications:
+    - We skip mopeds and motorcycles in the first version
+
+Parameters Tier 1:
+    - Vehicle category = PC,LCV,HDV,L
+        - Must sum to 100%
+        - vehicle_category(vcid, road_clazz, pc, lcv, hdv, l)
+            1|3424|10|80|4|12|4
+            2|3424|20|80|4|12|4
+            3|3424|30|80|4|12|4
+    - PC = Person Car, split into
+        - diesel, gasoline, LPG, EV, PHEV, ...
+        - percentage sum to 100
+        - EV, PHEV are removed from the computation
+    - LCV split into
+        - Diesel, gasoline
+            - percentage sum to 100
+    - HDV split into
+        - Diesel, CNG
+            - percentage sum to 100
+    - L category nothing further
+
+    - AADT at a road category level by default
+        - If no specific values available
+
+Parameters Tier2:
+    - Person cars
+        - mini, small, medium, large
+        - percentage sum to 100
+    - PHEV
+        - How large a percentage on EV? 0 - 100%
+
+API (tier 1):
+    - Comments/questions
+        - Each tier one schema, then tier number is not a parameter, this is to avoid
+          a lot of if-else in each SP
+        - How to return GeoJSON documents for, e.g., get_pollutants_route_list()?
+            - Does not want it to be a parameter
+
+    - get_profiles() -> list of identifiers
+    - get_segment_metadata(profile_id, lon, lat) -> single row
+        - Returns the OSM metadata related to the nearest segment (lon, lat)
+        - Format is <segment id><category><length><no-points> ...
+
+    - get_pollutants_total(profile_id, lon, lat) -> single row
+            - <segment id><pol 1><pol 2>, ... <pol 3>
+
+    - get_pollutants_detail(profile_id, lon, lat) -> table
+        - Gets the pollutants on a single road segment per vehicle category and fuel type
+        - Format is
+            <segment id><vehicle category><fuel type> <pol 1><pol 2>, ... <pol 3>
+            <segment id><vehicle category><fuel type> <pol 1><pol 2>, ... <pol 3>
+            <segment id><vehicle category><fuel type> <pol 1><pol 2>, ... <pol 3>
+            <segment id><vehicle category><fuel type> <pol 1><pol 2>, ... <pol 3>
+
+    - get_pollutants_route(list-of-points) -> single row
+        - Gets the total pollutions on the fastest route that goes through the list of points
+        - Format as get_pollutants for single segment
+
+    - get_pollutants_route_list(list-of-points) -> table (a row for each segment)
+        - Gets the pollution on a route with the contribution from each segment
+          on the route.
+        - Format <segment-id><pol 1><pol 2>, ... <pol 3>*
+
+    - get_pollutants_area(polygon) -> single row
+        - Gets the total pollution for an entire area, e.g., one zip code
+          or a municipality
+        - Format <segment-id><pol 1><pol 2>, ... <pol 3>*
+
+    - get_pollutants_area_list(polygon) -> table (a row for each segment)
+        - Gets the pollution for all segments in the area defined by the polygon.
+          One row for each segment in the area.
+        - Format <segment-id><pol 1><pol 2>, ... <pol 3>*
+
+Dimensions:
+    - Source "EMEP/EEA air pollutant emission inventory guidebook 2019 – Update Oct. 2021"
+        - File name 1.A.3.b.i-iv Road transport 2021.pdf
+    - dim_category (Table 3-5) (category_no smallint PK, abb varchar, dsc varchar)
+        - PC  = person car,
+        - LCV = light commercial vehicle
+        - HDV = heavy duty vehicle
+        - LC  = l-category
+
+    - dim_fuel (Table 3-5) (fuel_no int PK, fuel_name varchar, dsc varchar nullable)
+        - petrol
+        - diesel
+        - LPG
+        - CNG
+
+    - dim_pollutation (Table 3-5, Table 3-6, Table 3-7, ...)
+        - pollutation smallint PK, dsc varchar, unit varchar
+        - co|carbon monooxid|   -- Table 3-5
+        - co2                   -- Table 3-12
+        - nmvoc                 -- Table 3-5
+        - nox                   -- Table 3-6
+        - pm                    -- Table 3-6
+        - n2o                   -- table 3-7
+        - nh3                   -- table 3-7
+        - bc|black carbon|      -- Table 3-11
+        - so2                   -- based on Formula (2) and Table 3-14
+        - fuel consumption      -- based on Table 3-15
+    - dim_value (value_no, vname, dsc)
+        - mean
+        - min
+        - max
+    - dim_unit (unit_no smallint PK, unit_name varchar )
+        - 1 g/kg
+        - 2 ppm
+        - 3 ...
+
+
+    - fact
+        - category_no  int FK
+        - fuel_no      int FK
+        - value_no     int FK
+        - pollution_no int FK
+        - unit_no      int FK
+        - value        numeric
+
+Observations:
+    - Tier 1 has rows for fuel and category combination where mean=n.a., min=0, and max=0.
+      How should such rows be treated?
+        - Load with mean=null, min=0, and max=0 (currently implemented solution)
+        - Loade with mean=null, min=null, and max=null
+        - Do not load such rows
+    - Tier 1 include black carbon emission?
+    - Tier 1 SO2 emission?

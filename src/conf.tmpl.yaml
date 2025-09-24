@@ -1,0 +1,8 @@
+database:
+  host: "server.srv.aau.dk"
+  db: "db-name"
+  user: "username"
+  password: "verySecretePassword"
+  application_name: "greenroad"
+api:
+  hashIdSalt: "mySecureSalt"

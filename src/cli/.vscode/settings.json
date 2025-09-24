@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "${WorkspaceFolder}/.venv/lib",
+        "${WorkspaceFolder}/../core/.venv/lib"
+    ]
+}

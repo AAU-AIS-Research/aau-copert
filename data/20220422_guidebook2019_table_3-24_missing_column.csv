@@ -1,0 +1,17 @@
+NFR,Sector,Table,Type,Technology,Fuel,Abatement,Region,Pollutant,Value,Unit,CI_lower,CI_upper,Reference
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_03,Tier 2 emission factor,Buses,CNG,Urban CNG Buses - Euro III - 2000,NA,Benzo(a)pyrene,5.00E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_04,Tier 2 emission factor,Buses,CNG,Urban CNG Buses - EEV,NA,Benzo(a)pyrene,3.00E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_05,Tier 2 emission factor,Buses,Diesel,Urban Buses Standard - Conventional,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_06,Tier 2 emission factor,Buses,Diesel,Urban Buses Standard - Euro I - 91/542/EEC I,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_07,Tier 2 emission factor,Buses,Diesel,Urban Buses Standard - Euro II - 91/542/EEC II,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_08,Tier 2 emission factor,Buses,Diesel,Urban Buses Standard - Euro III - 2000,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_09,Tier 2 emission factor,Buses,Diesel,Urban Buses Standard - Euro IV - 2005,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_10,Tier 2 emission factor,Buses,Diesel,Urban Buses Standard - Euro V - 2008,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_11,Tier 2 emission factor,Buses,Diesel,Urban Buses Standard - Euro VI,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_12,Tier 2 emission factor,Buses,Diesel,Coaches Standard - Conventional,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_13,Tier 2 emission factor,Buses,Diesel,Coaches Standard - Euro I - 91/542/EEC I,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_14,Tier 2 emission factor,Buses,Diesel,Coaches Standard - Euro II - 91/542/EEC II,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_15,Tier 2 emission factor,Buses,Diesel,Coaches Standard - Euro III - 2000,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_16,Tier 2 emission factor,Buses,Diesel,Coaches Standard - Euro IV - 2005,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_17,Tier 2 emission factor,Buses,Diesel,Coaches Standard - Euro V - 2008,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iii,"Road transport, heavy duty vehicles",Table_3-24_18,Tier 2 emission factor,Buses,Diesel,Coaches Standard - Euro VI,NA,Benzo(a)pyrene,9.00E-07,g/km,,,Calculated using Tier 3 method

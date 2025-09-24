@@ -1,0 +1,1 @@
+drop function if exists public.get_closest_vertex(point geometry);

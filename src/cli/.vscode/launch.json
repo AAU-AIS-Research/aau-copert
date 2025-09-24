@@ -1,0 +1,66 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "DB up",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/greenroad/cli",
+            "args": [
+                "--conf", "~/.greenroad/development_conf.json",
+                "db",
+                "up"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Tier 1 calc emissions",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/greenroad/cli",
+            "args": [
+                "--conf", "~/.greenroad/development_conf.json",
+                "tier1",
+                "calculate-emissions",
+                "aau.default",
+                "aau.osm2po"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Tier 2 calc emissions",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/greenroad/cli",
+            "args": [
+                "--conf", "~/.greenroad/development_conf.json",
+                "tier2",
+                "calculate-emissions",
+                "aau.default",
+                "aau.osm2po"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Tier 3 calc emissions",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/greenroad/cli",
+            "args": [
+                "--conf", "~/.greenroad/development_conf.json",
+                "tier3",
+                "calculate-emissions",
+                "aau.default",
+                "ramboll.test"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+    ]
+}

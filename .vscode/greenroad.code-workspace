@@ -1,0 +1,37 @@
+{
+    "folders": [
+        {
+            "name": "ROOT",
+            "path": "../"
+        },
+        {
+            "name": "GreenRoadCore",
+            "path": "../src/core"
+        },
+        {
+            "name": "GreeneRoadCLI",
+            "path": "../src/cli"
+        },
+        {
+            "name": "GreenRoadAPI",
+            "path": "../src/api"
+        },
+        {
+            "name": "GreenRoadAnalysis",
+            "path": "../src/analysis"
+        }
+    ],
+    "settings": {
+        "python.formatting.provider": "black",
+        "python.analysis.typeCheckingMode": "basic",
+        "python.analysis.diagnosticMode": "workspace",
+        "files.watcherExclude": {
+            "**/.git/objects/**": true,
+            "**/.git/subtree-cache/**": true,
+            "**/.venv/**": true,
+            "**/node_modules/*/**": true,
+            "**/.hg/store/**": true,
+            "**/__pycache__": true,
+        }
+    }
+}

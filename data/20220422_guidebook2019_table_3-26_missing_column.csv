@@ -1,0 +1,30 @@
+NFR,Sector,Table,Type,Technology,Fuel,Abatement,Region,Pollutant,Value,Unit,CI_lower,CI_upper,Reference
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_01,Tier 2 emission factor,Mopeds and motorcycles,Petrol,2-stroke  - Conventional,NA,Benzo(a)pyrene,9.6E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_02,Tier 2 emission factor,Mopeds and motorcycles,Petrol,2-stroke  - Mop - Euro 1,NA,Benzo(a)pyrene,6.4E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_03,Tier 2 emission factor,Mopeds and motorcycles,Petrol,2-stroke  - Mop - Euro 2,NA,Benzo(a)pyrene,6.4E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_04,Tier 2 emission factor,Mopeds and motorcycles,Petrol,2-stroke  - Mop - Euro 3 and on,NA,Benzo(a)pyrene,6.4E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_05,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke  - Conventional,NA,Benzo(a)pyrene,9.6E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_06,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke  - Mop - Euro 1,NA,Benzo(a)pyrene,6.4E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_07,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke  - Mop - Euro 2,NA,Benzo(a)pyrene,6.4E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_08,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke  - Mop - Euro 3 and on,NA,Benzo(a)pyrene,6.4E-08,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_13,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke  - Conventional,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_14,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke  - Mot - Euro 1,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_15,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke  - Mot - Euro 2 and on,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_16,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke 250 - 750 cm³ - Conventional,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_17,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke 250 - 750 cm³ - Mot - Euro 1,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_18,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke 250 - 750 cm³ - Mot - Euro 2 and on,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_19,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke >750 cm³ - Conventional,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_20,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke >750 cm³ - Mot - Euro 1,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_21,Tier 2 emission factor,Mopeds and motorcycles,Petrol,4-stroke >750 cm³ - Mot - Euro 2 and on,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_22,Tier 2 emission factor,L-category,Diesel,Mini-cars - Conventional,NA,Benzo(a)pyrene,1.74E-06,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_23,Tier 2 emission factor,L-category,Diesel,Mini-cars - Euro 1,NA,Benzo(a)pyrene,1.74E-06,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_24,Tier 2 emission factor,L-category,Diesel,Mini-cars - Euro 2,NA,Benzo(a)pyrene,1.74E-06,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_25,Tier 2 emission factor,L-category,Diesel,Mini-cars - Euro 3,NA,Benzo(a)pyrene,1.74E-06,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_26,Tier 2 emission factor,L-category,Diesel,Mini-cars - Euro 4,NA,Benzo(a)pyrene,1.74E-06,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_27,Tier 2 emission factor,L-category,Diesel,Mini-cars - Euro 5,NA,Benzo(a)pyrene,1.74E-06,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_28,Tier 2 emission factor,L-category,Petrol,ATVs - Conventional,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_29,Tier 2 emission factor,L-category,Petrol,ATVs - Euro 1,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_30,Tier 2 emission factor,L-category,Petrol,ATVs - Euro 2,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_31,Tier 2 emission factor,L-category,Petrol,ATVs - Euro 3,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_32,Tier 2 emission factor,L-category,Petrol,ATVs - Euro 4,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method
+1.A.3.b.iv,"Road transport, mopeds & motorcycles",Table_3-26_33,Tier 2 emission factor,L-category,Petrol,ATVs - Euro 5,NA,Benzo(a)pyrene,3.20E-07,g/km,,,Calculated using Tier 3 method

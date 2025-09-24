@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "greenroad-api"
+version = "0.12.5"
+description = ""
+authors = ["Kasper Fromm Pedersen <kasperf@cs.aau.dk>"]
+packages = [{include = "greenroad"}]
+
+[tool.poetry.dependencies]
+python = "~3.11"
+fastapi = { extras = ["all"], version = "~0.88" }
+hashids = "~1.3"
+greenroad-core = "0.11.*"
+
+[tool.poetry.dev-dependencies]
+black = "^22.12"
+pylint = "^2.15"
+watchfiles = "^0.18"
+mypy = "^0.991"
+greenroad-core = { path = "../core", develop = true }
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

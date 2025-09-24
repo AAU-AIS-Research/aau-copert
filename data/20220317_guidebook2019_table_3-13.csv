@@ -1,0 +1,9 @@
+NFR,Sector,Table,Type,Technology,Fuel,Abatement,Region,Pollutant,Value,Unit,CI_lower,CI_upper,Reference,Pollutant_src,
+1.A.3.b.i,road transport,Table_3-13_1,Tier 1 emission factor,passenger car,petrol,,NA,CO2,8.84,g/kg fuel,7.83,9.89,AAU 2022,lubricant oil
+1.A.3.b.i,road transport,Table_3-13_2,Tier 1 emission factor,passenger car,diesel,,NA,CO2,8.74,g/kg fuel,8.01,11.3,AAU 2022,lubricant oil
+1.A.3.b.i,road transport,Table_3-13_3,Tier 1 emission factor,passenger car,lpg,,NA,CO2,8.84,g/kg fuel,7.83,9.89,AAU 2022,lubricant oil
+1.A.3.b.ii,road transport,Table_3-13_4,Tier 1 emission factor,light commercial vehicle,petrol,,NA,CO2,6.07,g/kg fuel,4.76,7.28,AAU 2022,lubricant oil
+1.A.3.b.ii,road transport,Table_3-13_5,Tier 1 emission factor,light commercial vehicle,diesel,,NA,CO2,6.41,g/kg fuel,5.41,7.72,AAU 2022,lubricant oil
+1.A.3.b.iii,road transport,Table_3-13_6,Tier 1 emission factor,heavy-duty vehicle,diesel,,NA,CO2,2.54,g/kg fuel,1.99,3.32,AAU 2022,lubricant oil
+1.A.3.b.iii,road transport,Table_3-13_7,Tier 1 emission factor,heavy-duty vehicle,cng,,NA,CO2,3.31,g/kg fuel,3.09,3.50,AAU 2022,lubricant oil
+1.A.3.b.iv,road transport,Table_3-13_8,Tier 1 emission factor,l-category,petrol,,NA,CO2,53.8,g/kg fuel,33.3,110,AAU 2022,lubricant oil

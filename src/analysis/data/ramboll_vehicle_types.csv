@@ -1,0 +1,70 @@
+category|size|fuel|compatible_fuel|euro_norm|engine_tech|count
+heavy-duty vehicle|rigid 20 - 26 t|diesel|diesel|euro iv|egr|145026
+heavy-duty vehicle|rigid 20 - 26 t|diesel|diesel|euro iv|scr|145026
+heavy-duty vehicle|rigid 20 - 26 t|diesel|diesel|euro v|egr|145026
+heavy-duty vehicle|rigid 20 - 26 t|diesel|diesel|euro v|scr|145026
+heavy-duty vehicle|rigid 20 - 26 t|diesel|diesel|euro vi a/b/c|dpf+scr|145026
+heavy-duty vehicle|rigid 26 - 28 t|diesel|diesel|euro iv|egr|145026
+heavy-duty vehicle|rigid 26 - 28 t|diesel|diesel|euro iv|scr|145026
+heavy-duty vehicle|rigid 26 - 28 t|diesel|diesel|euro v|egr|145026
+heavy-duty vehicle|rigid 26 - 28 t|diesel|diesel|euro v|scr|145026
+heavy-duty vehicle|rigid 26 - 28 t|diesel|diesel|euro vi a/b/c|dpf+scr|145026
+heavy-duty vehicle|rigid 28 - 32 t|diesel|diesel|euro iv|egr|145026
+heavy-duty vehicle|rigid 28 - 32 t|diesel|diesel|euro iv|scr|145026
+heavy-duty vehicle|rigid 28 - 32 t|diesel|diesel|euro v|egr|145026
+heavy-duty vehicle|rigid 28 - 32 t|diesel|diesel|euro v|scr|145026
+heavy-duty vehicle|rigid 28 - 32 t|diesel|diesel|euro vi a/b/c|dpf+scr|145026
+passenger car|large-suv-executive|diesel|diesel|euro 4|dpf|145026
+passenger car|large-suv-executive|diesel|diesel|euro 5|dpf|145026
+passenger car|large-suv-executive|diesel|diesel|euro 5|dpf with s/w update|145026
+passenger car|large-suv-executive|diesel|diesel|euro 6 a/b/c|dpf|145026
+passenger car|large-suv-executive|diesel|diesel|euro 6 a/b/c|dpf+scr|145026
+passenger car|large-suv-executive|diesel|diesel|euro 6 a/b/c|lnt+dpf|145026
+passenger car|large-suv-executive|petrol|petrol|euro 4|gdi|145026
+passenger car|large-suv-executive|petrol|petrol|euro 4|pfi|145026
+passenger car|large-suv-executive|petrol|petrol|euro 5|gdi|145026
+passenger car|large-suv-executive|petrol|petrol|euro 5|pfi|145026
+passenger car|large-suv-executive|petrol|petrol|euro 6 a/b/c|gdi|145026
+passenger car|large-suv-executive|petrol|petrol|euro 6 a/b/c|pfi|145026
+passenger car|large-suv-executive|petrol hybrid|petrol hybrid|euro 4|gdi|145026
+passenger car|large-suv-executive|petrol hybrid|petrol hybrid|euro 4|pfi|145026
+passenger car|large-suv-executive|petrol hybrid|petrol hybrid|euro 5|gdi|145026
+passenger car|large-suv-executive|petrol hybrid|petrol hybrid|euro 5|pfi|145026
+passenger car|large-suv-executive|petrol hybrid|petrol hybrid|euro 6 a/b/c|gdi|145026
+passenger car|large-suv-executive|petrol hybrid|petrol hybrid|euro 6 a/b/c|pfi|145026
+passenger car|medium|diesel|diesel|euro 4|dpf|145026
+passenger car|medium|diesel|diesel|euro 5|dpf|145026
+passenger car|medium|diesel|diesel|euro 5|dpf with s/w update|145026
+passenger car|medium|diesel|diesel|euro 6 a/b/c|dpf|145026
+passenger car|medium|diesel|diesel|euro 6 a/b/c|dpf+scr|145026
+passenger car|medium|diesel|diesel|euro 6 a/b/c|lnt+dpf|145026
+passenger car|medium|petrol|petrol|euro 4|gdi|145026
+passenger car|medium|petrol|petrol|euro 4|pfi|145026
+passenger car|medium|petrol|petrol|euro 5|gdi|145026
+passenger car|medium|petrol|petrol|euro 5|pfi|145026
+passenger car|medium|petrol|petrol|euro 6 a/b/c|gdi|145026
+passenger car|medium|petrol|petrol|euro 6 a/b/c|pfi|145026
+passenger car|medium|petrol hybrid|petrol hybrid|euro 4|gdi|145026
+passenger car|medium|petrol hybrid|petrol hybrid|euro 4|pfi|145026
+passenger car|medium|petrol hybrid|petrol hybrid|euro 5|gdi|145026
+passenger car|medium|petrol hybrid|petrol hybrid|euro 5|pfi|145026
+passenger car|medium|petrol hybrid|petrol hybrid|euro 6 a/b/c|gdi|145026
+passenger car|medium|petrol hybrid|petrol hybrid|euro 6 a/b/c|pfi|145026
+passenger car|small|diesel|diesel|euro 4|dpf|145026
+passenger car|small|diesel|diesel|euro 5|dpf|145026
+passenger car|small|diesel|diesel|euro 5|dpf with s/w update|145026
+passenger car|small|diesel|diesel|euro 6 a/b/c|dpf|145026
+passenger car|small|diesel|diesel|euro 6 a/b/c|dpf+scr|145026
+passenger car|small|diesel|diesel|euro 6 a/b/c|lnt+dpf|145026
+passenger car|small|petrol|petrol|euro 4|gdi|145026
+passenger car|small|petrol|petrol|euro 4|pfi|145026
+passenger car|small|petrol|petrol|euro 5|gdi|145026
+passenger car|small|petrol|petrol|euro 5|pfi|145026
+passenger car|small|petrol|petrol|euro 6 a/b/c|gdi|145026
+passenger car|small|petrol|petrol|euro 6 a/b/c|pfi|145026
+passenger car|small|petrol hybrid|petrol hybrid|euro 4|gdi|145026
+passenger car|small|petrol hybrid|petrol hybrid|euro 4|pfi|145026
+passenger car|small|petrol hybrid|petrol hybrid|euro 5|gdi|145026
+passenger car|small|petrol hybrid|petrol hybrid|euro 5|pfi|145026
+passenger car|small|petrol hybrid|petrol hybrid|euro 6 a/b/c|gdi|145026
+passenger car|small|petrol hybrid|petrol hybrid|euro 6 a/b/c|pfi|145026

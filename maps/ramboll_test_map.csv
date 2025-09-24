@@ -1,0 +1,12 @@
+Road ID;Road class;Length;Context;Off peak aadt;Morning peak aadt;Afternoon peak aadt;Off peak speed;Morning peak speed;Afternoon peak speed;Passenger car;Light Commercial Vehicle;Heavy-Duty Vehicle;Bus;L-Category;
+1;unclassified;6.39;rural;80;10;10;54.72;54.41;54.55;0.99;0;0.01;0;0;
+2;tertiary;334.72;rural;270;60;30;60.36;63.42;58.33;0.98148;0;0.01852;0;0;
+3;unclassified;103.41;rural;170;30;20;26.33;21.99;23.88;0.9729;0;0.0271;0;0;
+4;secondary;187.96;rural;1755;290;295;82.79;81.90;81.25;0.9729;0;0.0271;0;0;
+5;unclassified;210.45;rural;20;10;10;40.00;35.00;35.00;0.99;0;0.01;0;0;
+6;residential;223.62;rural;20;10;10;30.56;28.61;31.67;0.99;0;0.01;0;0;
+7;residential;46.61;rural;20;10;10;40.00;35.00;35.00;0.99;0;0.01;0;0;
+8;unclassified;664.85;rural;20;10;10;57.60;56.07;57.67;0.99;0;0.01;0;0;
+9;secondary;425.00;rural;1720;290;280;82.23;80.01;81.27;0.9735;0;0.0265;0;0;
+10;secondary;49.96;rural;20;10;10;40.00;35.00;35.00;0.99;0;0.01;0;0;
+12;unclassified;95.14;urban;20;10;10;45.00;35.00;35.00;0.99;0;0.01;0;0;
